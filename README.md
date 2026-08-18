@@ -21,7 +21,6 @@ A full-stack Retrieval-Augmented Generation (RAG) application that lets you uplo
 - [Running the Frontend](#running-the-frontend)
 - [Example Usage](#example-usage)
 - [Screenshots](#screenshots)
-- [Future Improvements](#future-improvements)
 
 ---
 
