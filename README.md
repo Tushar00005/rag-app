@@ -269,12 +269,3 @@ _Add screenshots here once the app is running locally:_
 - `docs/screenshots/documents.png`
 - `docs/screenshots/chat.png`
 
-## Future Improvements
-
-- Add a MySQL full-text/keyword pre-filter before vector scoring to scale beyond a few thousand chunks per user
-- Support incremental re-embedding when a document is re-uploaded/edited
-- Streaming token-by-token LLM responses (SSE/WebSocket) instead of a single response payload
-- OCR support for scanned/image-only PDFs
-- Multi-document filtering in chat (scope a question to specific documents)
-- Rate limiting and refresh-token rotation
-- Automated test suite (pytest for backend, Vitest/RTL for frontend)
